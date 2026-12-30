@@ -1,0 +1,7 @@
+
+gradio
+deepface
+tf-keras
+huggingface_hub
+numpy
+opencv-python-headless
